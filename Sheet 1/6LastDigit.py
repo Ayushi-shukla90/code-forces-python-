@@ -1,0 +1,5 @@
+N, M = map(int, input().split())
+last_digit_N = N % 10
+last_digit_M = M % 10
+summation = last_digit_N + last_digit_M
+print(summation)
